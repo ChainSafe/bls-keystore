@@ -1,7 +1,7 @@
 import {v4 as uuidV4} from "uuid";
 
 import { IKeystore, IKdfModule, ICipherModule, IChecksumModule } from "./types";
-import { kdf, defaultPbkdfModule, defaultScryptModule } from "./kdf";
+import { kdf, defaultPbkdfModule, defaultScryptModule, validateKdfParams } from "./kdf";
 import { checksum, verifyChecksum, defaultSha256Module } from "./checksum";
 import { cipherEncrypt, cipherDecrypt, defaultAes128CtrModule } from "./cipher";
 import { normalizePassword } from "./password";
@@ -12,6 +12,7 @@ export {
   defaultScryptModule,
   defaultSha256Module,
   defaultAes128CtrModule,
+  validateKdfParams,
 }
 
 /**
